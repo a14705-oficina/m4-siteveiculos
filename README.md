@@ -1,4 +1,4 @@
-# 📊 Gestão de Infraestrutura Escolar – Aplicação Web
+# 📊 Site de Venda de Veiculos – Aplicação Web
 
 ## 👤 Identificação
 - **Nome do aluno:** Diogo Campelo
